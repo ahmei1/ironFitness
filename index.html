@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Iron Fitness Kigali — Where Iron Sharpens Iron</title>
+  <meta name="description"
+    content="Iron Fitness is Kigali's premier gym offering world-class equipment, personal training, group classes, and a community that pushes you to your limits. Located in Kigali, Rwanda.">
+  <meta property="og:title" content="Iron Fitness Kigali — Where Iron Sharpens Iron">
+  <meta property="og:description"
+    content="Kigali's premier fitness destination. Premium equipment, expert trainers, and a community forged in iron.">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏋️</text></svg>">
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-content">
+      <a href="#" class="nav-logo" id="nav-logo">IRON <span>FITNESS</span></a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#programs">Programs</a></li>
+        <li><a href="#schedule">Schedule</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#testimonials">Reviews</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a href="#contact" class="nav-cta" id="nav-join-btn">Join Now</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <img src="images/hero.png" alt="Iron Fitness Kigali gym interior">
+    </div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <div class="hero-badge">Kigali's Premier Gym</div>
+      <h1>IRON <span class="highlight">FITNESS</span></h1>
+      <p class="hero-tagline">Where Iron Sharpens Iron — Forge your strongest self in the heart of Kigali, Rwanda</p>
+      <div class="hero-buttons">
+        <a href="#contact" class="btn-primary" id="hero-join-btn">Start Your Journey</a>
+        <a href="#programs" class="btn-secondary" id="hero-programs-btn">Explore Programs</a>
+      </div>
+    </div>
+    <div class="scroll-indicator"><span></span></div>
+  </section>
+
+  <!-- STATS -->
+  <section class="stats-bar">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-item reveal">
+          <h3>500+</h3>
+          <p>Active Members</p>
+        </div>
+        <div class="stat-item reveal">
+          <h3>15+</h3>
+          <p>Expert Trainers</p>
+        </div>
+        <div class="stat-item reveal">
+          <h3>50+</h3>
+          <p>Weekly Classes</p>
+        </div>
+        <div class="stat-item reveal">
+          <h3>24/7</h3>
+          <p>Open Access</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section about" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-image reveal">
+          <img src="images/weights.png" alt="Iron Fitness weight training area">
+        </div>
+        <div class="about-text reveal">
+          <div class="section-label">Our Story</div>
+          <h2>Welcome to <span>Iron Fitness</span> Kigali</h2>
+          <p>Born from a passion to elevate Rwanda's fitness culture, Iron Fitness stands as Kigali's most dedicated
+            training facility. Our philosophy is simple: <strong>"Where Iron Sharpens Iron"</strong> — meaning we grow
+            stronger together.</p>
+          <p>We provide a premium training environment with state-of-the-art equipment, expert coaching, and a community
+            that holds you accountable to your goals. Whether you're a beginner taking your first steps or an athlete
+            pushing your limits, Iron Fitness is your home.</p>
+          <div class="about-features">
+            <div class="about-feature"><span>⚡</span>
+              <p>Modern Equipment</p>
+            </div>
+            <div class="about-feature"><span>🏆</span>
+              <p>Certified Trainers</p>
+            </div>
+            <div class="about-feature"><span>💪</span>
+              <p>All Fitness Levels</p>
+            </div>
+            <div class="about-feature"><span>🌍</span>
+              <p>Inclusive Community</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROGRAMS -->
+  <section class="section programs" id="programs">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-label">What We Offer</div>
+        <h2 class="section-title">Our Programs</h2>
+        <p class="section-desc">From strength training to cardio, group classes to personal coaching — we have
+          everything you need to transform.</p>
+        <div class="gold-line"></div>
+      </div>
+      <div class="programs-grid">
+        <div class="program-card reveal" id="program-strength">
+          <div class="program-tag">Popular</div>
+          <img src="images/weights.png" alt="Strength training program">
+          <div class="program-info">
+            <h3>Strength Training</h3>
+            <p>Build muscle and power with our fully-equipped free weights section, squat racks, and resistance
+              machines. Programs designed for all levels.</p>
+          </div>
+        </div>
+        <div class="program-card reveal" id="program-cardio">
+          <img src="images/cardio.png" alt="Cardio fitness program">
+          <div class="program-info">
+            <h3>Cardio & Conditioning</h3>
+            <p>Burn fat and build endurance with treadmills, rowing machines, bikes, and high-intensity interval
+              training sessions.</p>
+          </div>
+        </div>
+        <div class="program-card reveal" id="program-functional">
+          <div class="program-tag">New</div>
+          <img src="images/training.png" alt="Functional training program">
+          <div class="program-info">
+            <h3>Functional Training</h3>
+            <p>Battle ropes, boxing bags, kettlebells, and bodyweight circuits. Train your body for real-world strength
+              and athleticism.</p>
+          </div>
+        </div>
+        <div class="program-card reveal" id="program-personal">
+          <img src="images/training.png" alt="Personal training program">
+          <div class="program-info">
+            <h3>Personal Training</h3>
+            <p>One-on-one sessions with certified trainers who create custom programs tailored to your goals, body type,
+              and schedule.</p>
+          </div>
+        </div>
+        <div class="program-card reveal" id="program-group">
+          <img src="images/yoga.png" alt="Group classes program">
+          <div class="program-info">
+            <h3>Group Classes</h3>
+            <p>Yoga, HIIT, spinning, aerobics, and more. Join our energetic group sessions and feed off the community
+              energy.</p>
+          </div>
+        </div>
+        <div class="program-card reveal" id="program-nutrition">
+          <img src="images/hero.png" alt="Nutrition guidance program">
+          <div class="program-info">
+            <h3>Nutrition Guidance</h3>
+            <p>Complement your training with expert nutrition advice. Meal plans and dietary coaching to fuel your
+              transformation.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCHEDULE -->
+  <section class="section schedule" id="schedule">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-label">Weekly Plan</div>
+        <h2 class="section-title">Class Schedule</h2>
+        <p class="section-desc">Structured classes throughout the week to fit your lifestyle. Drop in anytime.</p>
+        <div class="gold-line"></div>
+      </div>
+      <div class="schedule-wrapper reveal">
+        <table class="schedule-table">
+          <thead>
+            <tr>
+              <th>Time</th>
+              <th>Monday</th>
+              <th>Tuesday</th>
+              <th>Wednesday</th>
+              <th>Thursday</th>
+              <th>Friday</th>
+              <th>Saturday</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>06:00 – 07:00</td>
+              <td>HIIT</td>
+              <td>Yoga</td>
+              <td>HIIT</td>
+              <td>Yoga</td>
+              <td>HIIT</td>
+              <td>Open Gym</td>
+            </tr>
+            <tr>
+              <td>07:00 – 08:00</td>
+              <td>Strength</td>
+              <td>Cardio</td>
+              <td>Strength</td>
+              <td>Cardio</td>
+              <td>Strength</td>
+              <td>Boot Camp</td>
+            </tr>
+            <tr>
+              <td>09:00 – 10:00</td>
+              <td>Yoga</td>
+              <td>Functional</td>
+              <td>Yoga</td>
+              <td>Functional</td>
+              <td>Yoga</td>
+              <td>CrossFit</td>
+            </tr>
+            <tr>
+              <td>12:00 – 13:00</td>
+              <td>Open Gym</td>
+              <td>Open Gym</td>
+              <td>Open Gym</td>
+              <td>Open Gym</td>
+              <td>Open Gym</td>
+              <td>—</td>
+            </tr>
+            <tr>
+              <td>17:00 – 18:00</td>
+              <td>Boxing</td>
+              <td>Spinning</td>
+              <td>Boxing</td>
+              <td>Spinning</td>
+              <td>Boxing</td>
+              <td>—</td>
+            </tr>
+            <tr>
+              <td>18:00 – 19:00</td>
+              <td>CrossFit</td>
+              <td>Strength</td>
+              <td>CrossFit</td>
+              <td>Strength</td>
+              <td>CrossFit</td>
+              <td>—</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section class="section pricing" id="pricing">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-label">Membership Plans</div>
+        <h2 class="section-title">Choose Your Plan</h2>
+        <p class="section-desc">Flexible membership options designed for every commitment level. No hidden fees.</p>
+        <div class="gold-line"></div>
+      </div>
+
+      <!-- Individual Plans -->
+      <div class="pricing-grid">
+        <div class="pricing-card reveal" id="plan-monthly">
+          <h3>Monthly Plan</h3>
+          <div class="price">40,000 <small>RWF</small> <span>/month</span></div>
+          <ul class="pricing-features">
+            <li>Full gym access</li>
+            <li>All equipment included</li>
+            <li>Locker room access</li>
+            <li>Flexible commitment</li>
+          </ul>
+          <button class="pricing-btn" onclick="selectPlan('Monthly Plan - 40,000 RWF/month')">Get Started</button>
+        </div>
+        <div class="pricing-card reveal" id="plan-3month">
+          <h3>3-Month Plan</h3>
+          <div class="price">100,000 <small>RWF</small> <span>/3 months</span></div>
+          <ul class="pricing-features">
+            <li>Full gym access</li>
+            <li>All equipment included</li>
+            <li>Locker room access</li>
+            <li>Save vs monthly</li>
+          </ul>
+          <button class="pricing-btn" onclick="selectPlan('3-Month Plan - 100,000 RWF')">Get Started</button>
+        </div>
+        <div class="pricing-card featured reveal" id="plan-6month">
+          <div class="pricing-badge">Most Popular</div>
+          <h3>6-Month Plan</h3>
+          <div class="price">200,000 <small>RWF</small> <span>/6 months</span></div>
+          <ul class="pricing-features">
+            <li>Full gym access</li>
+            <li>All equipment included</li>
+            <li>Locker room access</li>
+            <li>Best value for commitment</li>
+          </ul>
+          <button class="pricing-btn" onclick="selectPlan('6-Month Plan - 200,000 RWF')">Get Started</button>
+        </div>
+        <div class="pricing-card reveal" id="plan-annual">
+          <h3>Annual Plan</h3>
+          <div class="price">300,000 <small>RWF</small> <span>/year</span></div>
+          <ul class="pricing-features">
+            <li>Full gym access</li>
+            <li>All equipment included</li>
+            <li>Locker room access</li>
+            <li>Maximum savings</li>
+          </ul>
+          <button class="pricing-btn" onclick="selectPlan('Annual Plan - 300,000 RWF/year')">Get Started</button>
+        </div>
+      </div>
+
+      <!-- Group Plans -->
+      <div class="section-header reveal" style="margin-top: 4rem;">
+        <div class="section-label">Group Packages</div>
+        <h2 class="section-title" style="font-size: 1.8rem;">Train Together, Save Together</h2>
+        <div class="gold-line"></div>
+      </div>
+      <div class="pricing-grid pricing-grid-2">
+        <div class="pricing-card reveal" id="plan-group-small">
+          <h3>Group of 2–9 People</h3>
+          <div class="price">35,000 <small>RWF</small> <span>/person</span></div>
+          <ul class="pricing-features">
+            <li>Full gym access per person</li>
+            <li>Train with friends</li>
+            <li>All equipment included</li>
+            <li>Group motivation</li>
+          </ul>
+          <button class="pricing-btn" onclick="selectPlan('Group (2-9) - 35,000 RWF/person')">Get Started</button>
+        </div>
+        <div class="pricing-card featured reveal" id="plan-group-large">
+          <div class="pricing-badge">Best Group Rate</div>
+          <h3>Group of 10 People</h3>
+          <div class="price">30,000 <small>RWF</small> <span>/person</span></div>
+          <ul class="pricing-features">
+            <li>Full gym access per person</li>
+            <li>Discounted group rate</li>
+            <li>All equipment included</li>
+            <li>Team training benefits</li>
+          </ul>
+          <button class="pricing-btn" onclick="selectPlan('Group (10) - 30,000 RWF/person')">Get Started</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="section testimonials" id="testimonials">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-label">What Members Say</div>
+        <h2 class="section-title">Real Results, Real People</h2>
+        <div class="gold-line"></div>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testimonial-card reveal">
+          <div class="stars">★ ★ ★ ★ ★</div>
+          <p>"Iron Fitness completely transformed my approach to health. The trainers are incredibly knowledgeable and
+            the atmosphere is electric. Best gym in Kigali, hands down!"</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">JM</div>
+            <div>
+              <div class="testimonial-name">Jean-Marie N.</div>
+              <div class="testimonial-role">Member since 2024</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card reveal">
+          <div class="stars">★ ★ ★ ★ ★</div>
+          <p>"I was intimidated at first, but the community here is so welcoming. I've lost 15kg in 6 months and gained
+            confidence I never knew I had. Iron sharpens iron — it's real!"</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">AK</div>
+            <div>
+              <div class="testimonial-name">Aline K.</div>
+              <div class="testimonial-role">Member since 2023</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card reveal">
+          <div class="stars">★ ★ ★ ★ ★</div>
+          <p>"The equipment is top-notch and the facility is always clean. Group classes are my favorite — the HIIT and
+            boxing sessions push me to my limits every time."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">PN</div>
+            <div>
+              <div class="testimonial-name">Patrick N.</div>
+              <div class="testimonial-role">Member since 2024</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-label">Get In Touch</div>
+        <h2 class="section-title">Contact Us</h2>
+        <p class="section-desc">Ready to start your fitness journey? Send us a message directly via WhatsApp or email.
+        </p>
+        <div class="gold-line"></div>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <h3>Let's <span>Connect</span></h3>
+          <p>Whether you have questions about memberships, want to book a free trial, or need directions — we're here
+            for you. Reach out and one of our team members will respond promptly.</p>
+          <div class="contact-detail">
+            <div class="contact-icon">📍</div>
+            <div>
+              <h4>Location</h4>
+              <p>Kigali, Rwanda</p>
+            </div>
+          </div>
+          <div class="contact-detail">
+            <div class="contact-icon">📞</div>
+            <div>
+              <h4>Phone / WhatsApp</h4><a href="tel:+250780000000">+250 780 000 000</a>
+            </div>
+          </div>
+          <div class="contact-detail">
+            <div class="contact-icon">✉️</div>
+            <div>
+              <h4>Email</h4><a href="mailto:ironfitnessrwanda@gmail.com">ironfitnessrwanda@gmail.com</a>
+            </div>
+          </div>
+          <div class="contact-detail">
+            <div class="contact-icon">🕐</div>
+            <div>
+              <h4>Hours</h4>
+              <p>Mon–Fri: 6AM – 10PM<br>Saturday: 6AM – 9PM<br>Sunday: 6AM – 8PM</p>
+            </div>
+          </div>
+          <div class="social-links">
+            <a href="https://www.instagram.com/ironfitnessrwanda" target="_blank" class="social-link"
+              id="social-instagram" aria-label="Instagram">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z" />
+              </svg>
+            </a>
+            <a href="https://wa.me/250780000000" target="_blank" class="social-link" id="social-whatsapp"
+              aria-label="WhatsApp">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+              </svg>
+            </a>
+          </div>
+        </div>
+        <div class="contact-form reveal" id="contact-form-wrapper">
+          <form id="contact-form">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="firstName">First Name</label>
+                <input type="text" id="firstName" name="firstName" placeholder="Your first name" required>
+              </div>
+              <div class="form-group">
+                <label for="lastName">Last Name</label>
+                <input type="text" id="lastName" name="lastName" placeholder="Your last name" required>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" required>
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone / WhatsApp Number</label>
+              <input type="tel" id="phone" name="phone" placeholder="+250 7XX XXX XXX" required>
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <select id="subject" name="subject" required>
+                <option value="">Select a topic...</option>
+                <option value="Membership Inquiry">Membership Inquiry</option>
+                <option value="Free Trial">Book a Free Trial</option>
+                <option value="Personal Training">Personal Training</option>
+                <option value="Group Classes">Group Classes</option>
+                <option value="General Question">General Question</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Your Message</label>
+              <textarea id="message" name="message"
+                placeholder="Tell us about your fitness goals or any questions you have..." required></textarea>
+            </div>
+            <div class="send-options">
+              <button type="button" class="send-btn send-whatsapp" id="send-whatsapp-btn" onclick="sendWhatsApp()">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+                </svg>
+                Send via WhatsApp
+              </button>
+              <button type="button" class="send-btn send-email" id="send-email-btn" onclick="sendEmail()">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 010 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z" />
+                </svg>
+                Send via Gmail
+              </button>
+            </div>
+            <p class="form-note">Your message will be sent directly — no account needed.</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MAP -->
+  <section class="map-section">
+    <iframe
+      src="https://maps.google.com/maps?q=Iron+Fitness+ltd+Kigali+Rwanda&t=&z=16&ie=UTF8&iwloc=&output=embed"
+      allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Iron Fitness Kigali location map"></iframe>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h3>IRON <span>FITNESS</span></h3>
+          <p>Where Iron Sharpens Iron. Kigali's premier fitness destination, built by the community, for the community.
+            Start your transformation today.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#programs">Programs</a></li>
+            <li><a href="#schedule">Schedule</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Programs</h4>
+          <ul>
+            <li><a href="#programs">Strength Training</a></li>
+            <li><a href="#programs">Cardio & HIIT</a></li>
+            <li><a href="#programs">Personal Training</a></li>
+            <li><a href="#programs">Group Classes</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="tel:+250780000000">+250 780 000 000</a></li>
+            <li><a href="mailto:ironfitnessrwanda@gmail.com">ironfitnessrwanda@gmail.com</a></li>
+            <li><a href="https://www.instagram.com/ironfitnessrwanda" target="_blank">@ironfitnessrwanda</a></li>
+            <li><a href="#contact">Kigali, Rwanda</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2024 Iron Fitness Rwanda. All rights reserved.</p>
+        <p>Follow us on <a href="https://www.instagram.com/ironfitnessrwanda" target="_blank">Instagram</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- TOAST NOTIFICATION -->
+  <div class="toast" id="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
